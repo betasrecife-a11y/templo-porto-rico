@@ -1,0 +1,13 @@
+TEMPLO PORTO RICO – MÃE MICHELY
+
+ARQUIVOS DO SITE
+- index.html: página principal.
+- assets/apresentacao-templo.mp4: vídeo de apresentação.
+- robots.txt e sitemap.xml: arquivos auxiliares para mecanismos de busca.
+
+PUBLICAÇÃO
+Envie o conteúdo desta pasta para a pasta pública do seu serviço de hospedagem (normalmente public_html ou www), mantendo a pasta assets junto de index.html.
+Depois, configure o domínio temploportorico.com.br na hospedagem e aponte os DNS conforme as instruções do provedor.
+
+IMPORTANTE
+O pacote está preparado, mas o site ainda não está publicado na internet. A publicação exige acesso ao painel da hospedagem e configuração do domínio.
